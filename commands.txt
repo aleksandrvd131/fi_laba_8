@@ -1,0 +1,6 @@
+add 1 Ivan Petrov 15.05.1995
+add 2 Anna Smirnova 03.11.2002
+add 3 Oleg Sokolov 20.01.1968
+add 1 Elena Volkova 10.07.1999
+remove 1
+add 4 Petr Ivanov 12.12.1985
